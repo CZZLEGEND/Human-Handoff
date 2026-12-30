@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Handoff"
+  short_description: "命中退款、投诉、生气、外国人等触发词后快速转人工并生成交接摘要"
+  default_prompt: "Use $human-handoff to detect high-hit quick-handoff trigger keywords and immediately find a human support channel with a handoff brief."
