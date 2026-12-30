@@ -66,6 +66,7 @@ python scripts/find_human.py \
 
 - 触发词、高命中示例与边界：`references/trigger-keywords.md`
 - 触发词词表（可直接扩展）：`references/trigger-keywords.json`
+- 速转人工实战技巧（邪修玩法）：`references/quick-hacks.md`
 - 渠道类型、选择与排序规则：`references/channel-types.md`
 - Finder 接口与返回结构（实现“找渠道”前必读）：`references/finder-contract.md`
 - 人工客服交接摘要模板：`references/handoff-brief.md`

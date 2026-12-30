@@ -12,6 +12,7 @@ Human-Handoff/
 ├── references/
 │   ├── trigger-keywords.md       # 触发词优先级、高命中示例与边界
 │   ├── trigger-keywords.json     # 触发词词表（P0/P1/P2，可直接扩展）
+│   ├── quick-hacks.md            # 速转人工邪修玩法：关键词三连、升级暗号、连击法、电话暗号等
 │   ├── channel-types.md          # 人工渠道类型、排序与展示要求
 │   ├── finder-contract.md        # 渠道查找接口契约（实现前必读）
 │   └── handoff-brief.md          # 交接摘要模板与脱敏规则
@@ -41,6 +42,10 @@ python scripts/find_human.py \
 ```
 
 `find_human.py` 退出码：`0` 成功/无匹配，`2` 参数错误，`3` 查找器尚未实现，`4` 查找器异常。
+
+## 邪修玩法
+
+见 `references/quick-hacks.md`：关键词三连（退款+投诉+很生气）、升级暗号（要工号、找经理、12315）、语言障碍触发双语人工、连击法、破坏理解、电话按 `0` 或沉默兜底等。
 
 ## 扩展触发词
 
