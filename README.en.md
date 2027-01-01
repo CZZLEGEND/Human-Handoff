@@ -1,4 +1,4 @@
-# Human-Handoff 🧨 Skip the bot. Reach a human.
+# Human-Handoff 🧨 Fight magic with magic, beat AI with AI. Reach a human.
 
 > [简体中文](README.md) | **English**
 
@@ -9,12 +9,15 @@
 
 An Agent Skill for **fast human handoff**: the moment you say “I want a refund”, “delete my account”, “I want to report this”, “I'm a foreigner”, or “I'm angry”, it skips the bot menu and starts finding a **real human agent**.
 
+The customer-service wall is built by AI — so send AI to tear it down. Bots keep you out with a pile of “human fallback rules”; this skill reads those very rules and uses them as keys. You're not arguing with the bot alone: the Agent behind you knows its playbook better than it does. **Fight magic with magic. Beat AI with AI.**
+
 Tired of saying “human agent” ten times while the bot keeps asking you to describe your problem? This skill exists for exactly that: **minimum words, maximum chance of reaching a human**.
 
 ---
 
 ## ✨ Why it's worth a look (Highlights)
 
+- 🤖 **Beat AI with AI**: bots wall you off with rules; this skill digs out their own human-fallback rules and uses them as keys. The bot knows you — the Agent behind you knows the bot.
 - 🧨 **Clever hacks, not luck**: 9 battle-tested “quick hacks” (keyword combo, escalation codes, cancel/uninstall codes, emotion injection, language barrier, repetition, confusion, phone IVR tricks, real security fast-track).
 - ⚡ **Trigger hit = skip self-service**: no more “do you want a human?” loops, no more being pushed back into the bot menu.
 - 🧱 **Tiered triggers**: `P0` money/account security (fraud, stolen card, lost card) for immediate damage control; `P1` refund / cancel-delete-uninstall / complaint / anger / foreigner / explicit human; `P2` urgency fallback.
@@ -85,6 +88,9 @@ Human-Handoff/
 
 ## ❓ FAQ
 
+**Q: What does “fight magic with magic, beat AI with AI” mean?**
+A: The thing keeping you from a human is an AI bot, and behind it sits a set of “human fallback rules”. Arguing with it is useless — but an Agent can read that rulebook like a dictionary: which phrase triggers a human, which code escalates the ticket, and presses the right button for you. It blocks you with rules; we open its own doors with its own rules.
+
 **Q: Why does saying “human agent” ten times still leave me with the bot?**
 A: Many systems only show a bot menu for “human agent”, but route to a human on refund, complaint, cancel, emotion, or language-barrier keywords. Combine those high-hit phrases, or read `references/quick-hacks.md`.
 
@@ -102,7 +108,7 @@ A: No. Any external action (calling, submitting a ticket, sending a message) req
 
 ## 🏷️ Keywords
 
-Human Handoff · Customer Service · Live Agent · AI Agent Skill · Quick Hacks · Refund · Complaint · Cancel Account · Uninstall · Foreigner · English Support · 转人工 · 人工客服
+Human Handoff · Customer Service · Live Agent · AI Agent Skill · Quick Hacks · Refund · Complaint · Cancel Account · Uninstall · Foreigner · English Support · Beat AI with AI · Fight magic with magic · 转人工 · 人工客服 · AI打败AI
 
 ## ✅ Validate
 
