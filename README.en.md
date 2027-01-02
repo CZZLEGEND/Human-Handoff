@@ -60,6 +60,15 @@ python scripts/find_human.py \
 
 `find_human.py` exit codes: `0` ok / no match, `2` invalid args, `3` finder not implemented, `4` finder error.
 
+## 🔌 Direct Invocation (Install)
+
+This repository is a standard Agent Skill (`SKILL.md` + `references/` + optional `scripts/`), so clients that support Agent Skills can invoke it directly — no extra code required:
+
+- **OpenAI Codex / ChatGPT**: use the entry in `agents/openai.yaml`; invoke directly as `$human-handoff`.
+- **Claude Code**: place the repository at `~/.claude/skills/human-handoff/` (or `.claude/skills/human-handoff/` in a project); it triggers from the `description` or can be named explicitly. For a fixed slash command, copy `commands/human-handoff.md` to `~/.claude/commands/` and call `/human-handoff I want a refund`.
+- **Cursor / other Agent Skills clients**: put the repository in the client's skills directory; clients that only support custom commands can use `commands/human-handoff.md` as a thin wrapper.
+- **Works without running scripts**: `scripts/match_triggers.py` is an optional deterministic helper (implemented), and `find_channels` in `scripts/find_human.py` is the remaining extension point. Without Python, the agent can still match triggers from `SKILL.md` and `references/trigger-keywords.json`.
+
 ## 📦 Skill Layout
 
 ```text
@@ -69,6 +78,8 @@ Human-Handoff/
 ├── README.en.md                  # English README (this file)
 ├── agents/
 │   └── openai.yaml               # UI metadata and default prompt
+├── commands/
+│   └── human-handoff.md          # Thin slash-command wrapper (copy to client commands dir)
 ├── references/
 │   ├── trigger-keywords.md       # Priorities, high-hit examples, boundaries
 │   ├── trigger-keywords.json     # Keyword rules (P0/P1/P2, easy to extend)

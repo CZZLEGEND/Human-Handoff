@@ -60,6 +60,15 @@ python scripts/find_human.py \
 
 `find_human.py` 退出码：`0` 成功/无匹配，`2` 参数错误，`3` 查找器尚未实现，`4` 查找器异常。
 
+## 🔌 直接调用（接入 Agent）
+
+本仓库本身就是标准 Agent Skill（`SKILL.md` + `references/` + 可选 `scripts/`），无需额外开发代码，支持 Agent Skills 的客户端可直接调用：
+
+- **OpenAI Codex / ChatGPT**：使用 `agents/openai.yaml` 的默认入口，直接 `$human-handoff` 调用。
+- **Claude Code**：将整个仓库放到 `~/.claude/skills/human-handoff/`（或项目内 `.claude/skills/human-handoff/`），按 `description` 自动触发，或明确点名使用；想要固定斜杠命令，把 `commands/human-handoff.md` 复制到 `~/.claude/commands/`，之后用 `/human-handoff 我要退款` 直接调用。
+- **Cursor / 其他支持 Agent Skills 的客户端**：将仓库放进对应的 skills 目录即可；只支持自定义命令的客户端可用 `commands/human-handoff.md` 做薄包装。
+- **不跑脚本也能用**：`scripts/match_triggers.py` 是可选确定性辅助（已实现），`scripts/find_human.py` 的 `find_channels` 是待实现扩展点；没有 Python 环境时，Agent 按 `SKILL.md` 和 `references/trigger-keywords.json` 也能完成触发词匹配。
+
 ## 📦 Skill 结构
 
 ```text
@@ -69,6 +78,8 @@ Human-Handoff/
 ├── README.en.md                  # English README
 ├── agents/
 │   └── openai.yaml               # UI 元数据与默认提示词
+├── commands/
+│   └── human-handoff.md          # 斜杠命令薄包装（复制到客户端 commands 目录）
 ├── references/
 │   ├── trigger-keywords.md       # 触发词优先级、高命中示例与边界
 │   ├── trigger-keywords.json     # 触发词词表（P0/P1/P2，可直接扩展）
